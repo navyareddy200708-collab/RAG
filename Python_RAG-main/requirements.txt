@@ -1,0 +1,5 @@
+# IP-SAKTI Sahayak Requirements
+streamlit>=1.35.0
+pymupdf>=1.24.0
+numpy>=1.26.0
+requests>=2.31.0
